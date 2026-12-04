@@ -1,8 +1,8 @@
-name: 签到
+name: 签到1204
 on:
   workflow_dispatch:
   schedule:
-    - cron: '10 17 * * *'
+    - cron: '54 1 * * *'
 permissions:
   contents: read
   actions: write
